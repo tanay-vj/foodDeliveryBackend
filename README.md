@@ -1,4 +1,4 @@
-# 🍔 Food Delivery Backend - PolarisR2
+# 🍔 Food Delivery Backend
 
 Backend system for food delivery services (like Swiggy/Zomato) built with Go.
 
